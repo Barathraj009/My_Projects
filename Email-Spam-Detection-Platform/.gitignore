@@ -1,0 +1,31 @@
+# --- Python / backend --------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+backend/.env
+backend/mailguard.db
+backend/*.db
+*.db
+
+# Trained model artifacts are reproducible via `python -m ml.train`
+backend/models/*.joblib
+backend/models/metrics.json
+
+.pytest_cache/
+
+# --- Node / frontend -----------------------------------------------------
+node_modules/
+frontend/dist/
+dist/
+frontend/.env
+frontend/node_modules/
+*.log
+npm-debug.log*
+
+# --- OS / editor -----------------------------------------------------
+.DS_Store
+.vscode/
+.idea/
